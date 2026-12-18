@@ -16,7 +16,7 @@
 
 Помощник для **Kingdom Guard** на Windows, Android и в браузере. Позволяет управлять несколькими аккаунтами, включать автофарм и собирать награды по расписанию.
 
-[Сайт «Эриды»](https://24erida.ru/) · [Эрида Lite](https://web.24erida.ru/) · [Описание на GitHub](https://github.com/marksoft1993/Kingdom-Guard-Bot)
+[Сайт «Эриды»](https://24erida.ru/) · [Эрида Lite](https://web.24erida.ru/?mode=lite) · [Описание на GitHub](https://github.com/marksoft1993/Kingdom-Guard-Bot)
 
 ## Архитектор альянса
 
